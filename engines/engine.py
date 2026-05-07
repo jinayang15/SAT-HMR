@@ -32,7 +32,8 @@ class Engine():
         self.eval_func_maps = {'agora_validation': evaluate_agora,
                                 'bedlam_validation_6fps': evaluate_agora,
                                 'agora_test': test_agora,
-                                '3dpw_test': evaluate_3dpw,}
+                                '3dpw_test': evaluate_3dpw,
+                                'worldpose_validation': evaluate_worldpose}
         self.inference_func = inference
 
         if self.mode == 'train':

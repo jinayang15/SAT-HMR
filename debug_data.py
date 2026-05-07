@@ -1,6 +1,7 @@
 from datasets.multiple_datasets import datasets_dict     
 
-ds_names = ['agora','bedlam','crowdpose','mpii','coco','3dpw','h36m']
+# ds_names = ['agora','bedlam','crowdpose','mpii','coco','3dpw','h36m']
+ds_names = ['worldpose']
 ds_splits =  ['train','train_6fps','train','train','train','train','train']
 
 # use it to visualize GTs
