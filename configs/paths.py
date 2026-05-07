@@ -1,4 +1,4 @@
-dataset_root = '/DATA/disk0/suchi/sat_share/datasets'
+dataset_root = '/home/jina/SAT-HMR/data'
 
 smpl_model_path = './weights/smpl_data'
 smpl_mean_path = './weights/smpl_data/smpl/smpl_mean_params.npz'
